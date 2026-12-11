@@ -1,0 +1,10 @@
+{
+  "name": "Afaan Oromoo AI Assistant",
+  "description": "A powerful AI assistant that translates, converses in Afaan Oromoo, and generates images, videos, vector graphics, and speech using Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
